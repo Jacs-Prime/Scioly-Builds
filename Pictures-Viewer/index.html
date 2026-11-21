@@ -54,7 +54,16 @@
 <div id="sidebar">
   <ul>
     <li class="item" data-scene="alice_millar_1" onclick="loadScene('alice_millar_1');pan(alice_millar_1)">Alice Millar Chapel</li> 
-    <li class="item" onclick="loadScene('fisk_217_1');pan(fisk_217_1)">Fisk Hall 217</li> 
+    <li class="folder">Annenberg Hall
+      <ul>
+        <li class="item" data-scene="annenburg_G01_1" onclick="loadScene('annenburg_G01_1');pan(annenburg_G01_1)">Annenberg G01</li>
+        <li class="item" data-scene="annenburg_G15_1" onclick="loadScene('annenburg_G15_1');pan(annenburg_G01_1)">Annenberg G15</li>
+        <li class="item" data-scene="annenburg_G21_1" onclick="loadScene('annenburg_G21_1');pan(annenburg_G01_1)">Annenberg G21</li>
+        <li class="item" data-scene="annenburg_G28_1" onclick="loadScene('annenburg_G28_1');pan(annenburg_G01_1)">Annenberg G28</li>
+        <li class="item" data-scene="annenburg_G32_1" onclick="loadScene('annenburg_G32_1');pan(annenburg_G01_1)">Annenberg G32</li>
+      </ul>
+    </li>
+    <li class="item" data-scene="fisk_217_1" onclick="loadScene('fisk_217_1');pan(fisk_217_1)">Fisk Hall 217</li> 
     <li class="folder">Ford
       <ul>
         <li class="item" data-scene="ford_hive_1" onclick="loadScene('ford_hive_1');pan(ford_hive_1)">Ford Hive</li>
@@ -72,6 +81,7 @@
     <li class="item" data-scene="kresge_kaplan_1" onclick="loadScene('kresge_kaplan_1');pan(kresge_kaplan_1)">Kresge Alice Kaplan Institute Lounge</li> 
     <li class="item" data-scene="lutkin_hall_1" onclick="loadScene('lutkin_hall_1');pan(lutkin_hall_1)">Lutkin Hall</li>
     <li class="item" data-scene="norris_louis_1" onclick="loadScene('norris_louis_1');pan(norris_louis_1)">Norris Louis Room</li> 
+    <li class="item" data-scene="pancoe_aud_1" onclick="loadScene('pancoe_aud_1');pan(pancoe_aud_1)">Pancoe Auditorium</li>
     <li class="folder">Silverman Hall 
       <ul> 
         <li class="item" data-scene="silverman_lobby_1_1" onclick="loadScene('silverman_lobby_1_1');pan(silverman_lobby_1_1)">First Floor Lobby</li> 
@@ -84,7 +94,14 @@
       <ul>
         <li class="item" data-scene="tech_willens_atrium_1" onclick="loadScene('tech_willens_atrium_1');pan(tech_willens_atrium_1)">Willens Atrium</li>
         <li class="item" data-scene="tech_earth_atrium_1" onclick="loadScene('tech_earth_atrium_1');pan(tech_earth_atrium_1)">Earth and Planetary Sciences Atrium</li>
-        <li class="item" data-scene="tech_A110_1" onclick="loadScene('tech_A110_1');map.panTo(tech_willens_atrium_1.getLatLng(), 14);">Tech A110</li>
+        <li class="item" data-scene="tech_A110_1" onclick="loadScene('tech_A110_1');pan(tech_building)">Tech A110</li>
+        <li class="item" data-scene="tech_L211_1" onclick="loadScene('tech_L211_1');pan(tech_building)">Tech L211</li>
+        <li class="item" data-scene="tech_L251_1" onclick="loadScene('tech_L251_1');pan(tech_building)">Tech L251</li>
+        <li class="item" data-scene="tech_LG66_1" onclick="loadScene('tech_LG66_1');pan(tech_building)">Tech LG66</li>
+        <li class="item" data-scene="tech_LR4_1" onclick="loadScene('tech_LR4_1');pan(tech_building)">Tech LR4</li>
+        <li class="item" data-scene="tech_LR5_1" onclick="loadScene('tech_LR5_1');pan(tech_building)">Tech LR5</li>
+        <li class="item" data-scene="tech_M164_1" onclick="loadScene('tech_M164_1');pan(tech_building)">Tech M164</li>
+        <li class="item" data-scene="tech_M345_1" onclick="loadScene('tech_M345_1');pan(tech_building)">Tech M345</li>
       </ul>
     </li>
     <li class="item" data-scene="wirtz_struble_theatre_1" onclick="loadScene('wirtz_struble_theatre_1');pan(wirtz_struble_theatre_1)">Wirtz Center Struble Theatre</li>
@@ -110,6 +127,7 @@ crossorigin=""></script>
 var tech_willens_atrium_1 = L.marker([42.058271, -87.675865]).addTo(map); tech_willens_atrium_1.bindPopup("<b>Willens Atrium</b>");
 
 var alice_millar_1 = L.marker([42.050496, -87.677156]).addTo(map); alice_millar_1.bindPopup("<b>Alice Millar Chapel</b>");
+var annenburg_G01_1 = L.marker([42.05607, -87.674537]).addTo(map); annenburg_G01_1.bindPopup("<b>Annenberg Hall</b>");
 var fisk_217_1 = L.marker([42.050842, -87.674141]).addTo(map); fisk_217_1.bindPopup("<b>Fisk 217</b>");
 var ford_hive_1 = L.marker([42.056927, -87.676546]).addTo(map); ford_hive_1.bindPopup("<b>Ford Design Center</b>");
 var harris_107_1 = L.marker([42.051256, -87.676180]).addTo(map); harris_107_1.bindPopup("<b>Harris Hall</b>");
@@ -117,7 +135,9 @@ var jacobs_atrium_1 = L.marker([42.054137, -87.676357]).addTo(map); jacobs_atriu
 var kresge_kaplan_1 = L.marker([42.051609, -87.675061]).addTo(map); kresge_kaplan_1.bindPopup("<b>Kaplan Lounge</b>");
 var lutkin_hall_1 = L.marker([42.051023, -87.680249]).addTo(map); lutkin_hall_1.bindPopup("<b>Lutkin Hall</b>");
 var norris_louis_1 = L.marker([42.053409, -87.672572]).addTo(map); norris_louis_1.bindPopup("<b>Louis Room</b>");
+var pancoe_aud_1 = L.marker([42.057133, -87.673569]).addTo(map); pancoe_aud_1.bindPopup("<b>Pancoe Auditorium</b>");
 var silverman_lobby_1_1 = L.marker([42.056392, -87.673817]).addTo(map); silverman_lobby_1_1.bindPopup("<b>Silverman Lobbies</b>");
+var tech_building = L.marker([42.057967, -87.676106]).addTo(map); tech_building.bindPopup("<b>Technological Institute</b>");
 var tech_earth_atrium_1 = L.marker([42.057389, -87.676236]).addTo(map); tech_earth_atrium_1.bindPopup("<b>Earth and Planetary Sciences Atrium</b>");
 var wirtz_struble_theatre_1 = L.marker([42.051987, -87.673288]).addTo(map); wirtz_struble_theatre_1.bindPopup("<b>Struble Theatre</b>");
 
@@ -133,6 +153,26 @@ const viewer = pannellum.viewer('viewer', {
   },
 
   scenes: {
+    annenburg_G01_1: {
+      panorama: 'scenes/annenburg_G01_1.jpg',
+      autoLoad: true,
+    },
+    annenburg_G15_1: {
+      panorama: 'scenes/annenburg_G15_1.jpg',
+      autoLoad: true,
+    },
+    annenburg_G21_1: {
+      panorama: 'scenes/annenburg_G21_1.jpg',
+      autoLoad: true,
+    },
+    annenburg_G28_1: {
+      panorama: 'scenes/annenburg_G28_1.jpg',
+      autoLoad: true,
+    },
+    annenburg_G32_1: {
+      panorama: 'scenes/annenburg_G32_1.jpg',
+      autoLoad: true,
+    },
     jacobs_atrium_1: {
       panorama: 'scenes/jacobs_atrium_1.jpg',
       autoLoad: true,
@@ -170,6 +210,30 @@ const viewer = pannellum.viewer('viewer', {
         type: 'scene',
         text: 'Go to Stage',
         sceneId: 'norris_louis_1'
+      },
+      ]
+    },
+    pancoe_aud_1: {
+      panorama: 'scenes/pancoe_aud_1.jpg',
+      autoLoad: true,
+      hotSpots: [{
+        pitch: -6,
+        yaw: 0,
+        type: 'scene',
+        text: 'Go to Stage',
+        sceneId: 'pancoe_aud_2'
+      },
+      ]
+    },
+    pancoe_aud_2: {
+      panorama: 'scenes/pancoe_aud_2.jpg',
+      autoLoad: true,
+      hotSpots: [{
+        pitch: -6,
+        yaw: 0,
+        type: 'scene',
+        text: 'Go to Entrance',
+        sceneId: 'pancoe_aud_1'
       },
       ]
     },
@@ -506,6 +570,34 @@ const viewer = pannellum.viewer('viewer', {
     },
     tech_A110_1: {
       panorama: 'scenes/tech_A110_1.jpg',
+      autoLoad: true,
+    },
+    tech_L211_1: {
+      panorama: 'scenes/tech_L211_1.jpg',
+      autoLoad: true,
+    },
+    tech_L251_1: {
+      panorama: 'scenes/tech_L251_1.jpg',
+      autoLoad: true,
+    },
+    tech_LG66_1: {
+      panorama: 'scenes/tech_LG66_1.jpg',
+      autoLoad: true,
+    },
+    tech_LR4_1: {
+      panorama: 'scenes/tech_LR4_1.jpg',
+      autoLoad: true,
+    },
+    tech_LR5_1: {
+      panorama: 'scenes/tech_LR5_1.jpg',
+      autoLoad: true,
+    },
+    tech_M164_1: {
+      panorama: 'scenes/tech_M164_1.jpg',
+      autoLoad: true,
+    },
+    tech_M345_1: {
+      panorama: 'scenes/tech_M345_1.jpg',
       autoLoad: true,
     },
     alice_millar_1: {
